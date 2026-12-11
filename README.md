@@ -88,6 +88,8 @@ He desarrollado una serie de herramientas y frameworks diseñados para extender 
 | [**pg_passwd_match**](https://github.com/CR0NYM3X/pg_passwd_match) | homologar las contraseñas en servidores destinos, tomando como referencia un servidor origen |
 | [**pg_prttb**](https://github.com/CR0NYM3X/pg_prttb) |  Crea particiones de forma rápida y sencilla sin programas externos |
 | [**pg-csql-maint**](https://github.com/CR0NYM3X/pg-csql-maint) |  Realiza mantenimientos multiproceso (Analyze,Vacuum, vacuum full y Reindex) |
+| [**PG-SQLMeta-Tracker**](https://github.com/CR0NYM3X/PG-SQLMeta-Tracker) | Herramienta recolectora de metadatos para PostgreSQL Y SQL Server |
+
 
 
 
